@@ -1,0 +1,10 @@
+form {
+    input {
+        &.error {
+            border: 1px solid red;
+            background-color: oklch(0.961 0.012 35.332);
+            color: red;
+            caret-color: red;
+        }
+    }
+}
