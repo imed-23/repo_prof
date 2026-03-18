@@ -3,7 +3,7 @@ const main = document.querySelector('main');
 const response = await fetch('/assets/php/database/data.php');
 const data = await response.json();
 main.innerHTML = '';
-data.forEach((datum) => {
+data.forEach((datum, i) => {
     const article = document.createElement('c-card');
     article.innerHTML = `<header>
 <h2>${datum.title}</h2>
@@ -15,7 +15,7 @@ data.forEach((datum) => {
 </section>
 
 <footer>
-      <a href="/article/1">&gt; LIRE L'ARTICLE</a>
+      <a href="/article.php?id=${i}">&gt; LIRE L'ARTICLE</a>
 </footer>`;
 
     main.appendChild(article);
