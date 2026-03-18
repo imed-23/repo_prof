@@ -1,7 +1,7 @@
 <?php
 $title = 'Accueil';
 
-$js = '<script async src="assets/js/ajax.js" type="module"></script>';
+$js = '<script async src="assets/js/CBtn/index.js" type="module"></script><script async src="assets/js/ajax.js" type="module"></script>';
 
 require_once 'assets/php/template/nav.php';
 ?>
@@ -32,7 +32,7 @@ require_once 'assets/php/template/nav.php';
   <form>
     <label for="email">Indiquer votre email</label>
     <input id="email" name="email" placeholder="Insert coin (Email)" type="text"/>
-    <button>SEND</button>
+    <c-btn variant="secondary" size="small">SEND</c-btn>
   </form>
 </section>
 
