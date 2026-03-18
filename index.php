@@ -1,6 +1,8 @@
 <?php
 $title = 'Accueil';
 
+
+$css = '<link rel="stylesheet" href="assets/css/index.css">';
 $js = '<script async src="assets/js/CBtn/index.js" type="module"></script><script async src="assets/js/ajax.js" type="module"></script>';
 
 require_once 'assets/php/i18n/trad.php';

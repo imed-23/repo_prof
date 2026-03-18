@@ -8,6 +8,7 @@
   </title>
 
   <link href="assets/css/style.css" rel="stylesheet"/>
+  <?= $css; ?>
 
   <?= $js; ?>
 </head>
