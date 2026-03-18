@@ -27,6 +27,7 @@ body {
     justify-content: space-between;
     align-items: center;
     background-color: var(--grey-color);
+    padding-inline: 1rem;
 
     img {
         width: 3rem;

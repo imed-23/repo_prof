@@ -59,4 +59,13 @@ body {
             transform: rotate(360deg);
         }
     }
+
+    > section {
+        &:last-of-type {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 2rem;
+        }
+    }
 }
