@@ -2,7 +2,6 @@
 $title = 'Admin';
 
 session_start();
-var_dump($_SESSION);
 
 require_once 'assets/php/template/nav.php';
 require_once 'assets/php/database/User.php';
@@ -29,6 +28,7 @@ setcookie(
     <thead>
     <tr>
       <th scope="col">id</th>
+      <th scope="col">Image de profil</th>
       <th scope="col">Prénom</th>
       <th scope="col">Nom</th>
       <th scope="col">Email</th>
@@ -40,6 +40,9 @@ setcookie(
     <?php foreach ($users as $user) : ?>
       <tr>
         <td><?= $user['id'] ?></td>
+        <td>
+          <img src="/assets/img/user/<?= $user['photo'] ?>" alt=""/>
+        </td>
         <td><?= $user['first_name'] ?></td>
         <td><?= $user['last_name'] ?></td>
         <td><?= $user['email'] ?></td>
